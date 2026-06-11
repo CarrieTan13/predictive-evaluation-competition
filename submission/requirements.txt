@@ -1,0 +1,7 @@
+# Runtime dependencies for the submission container.
+# NOTE: the example deployment disables runtime pip installs by default; these
+# versions document the environment the code was developed/tested against. The
+# platform image already provides torch + sentence-transformers in most setups.
+sentence-transformers>=2.7.0
+torch>=2.1.0
+numpy>=1.24.0
